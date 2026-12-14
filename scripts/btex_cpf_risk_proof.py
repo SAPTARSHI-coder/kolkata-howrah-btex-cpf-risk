@@ -2,7 +2,7 @@
 Master Reproduction and Verification Pipeline
 Title: Conditional Probability Function (CPF) Polar Vectors, BTEX Speciation,
        and Inhalation Carcinogenic Risk Assessment across Kolkata and Howrah
-Target Journal: Environmental Pollution (Elsevier)
+Target journal: withheld during peer review
 Author: Saptarshi Sadhu (Adamas University, Kolkata, India)
 """
 
